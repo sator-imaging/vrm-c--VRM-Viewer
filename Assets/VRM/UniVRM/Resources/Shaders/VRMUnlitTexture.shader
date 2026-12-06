@@ -1,4 +1,4 @@
-﻿Shader "VRM/UnlitTexture"
+Shader "VRM/UnlitTexture"
 {
 	Properties
 	{

@@ -1,4 +1,4 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UniGLTF;
 using UnityEngine;
 using System.Linq;

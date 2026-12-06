@@ -1,4 +1,4 @@
-﻿Shader "VRM/UnlitCutout"
+Shader "VRM/UnlitCutout"
 {
 Properties {
 	_MainTex ("Base (RGB) Trans (A)", 2D) = "white" {}

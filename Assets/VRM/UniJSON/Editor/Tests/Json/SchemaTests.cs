@@ -1,4 +1,4 @@
-﻿#pragma warning disable 0649
+#pragma warning disable 0649
 using NUnit.Framework;
 
 namespace UniJSON
