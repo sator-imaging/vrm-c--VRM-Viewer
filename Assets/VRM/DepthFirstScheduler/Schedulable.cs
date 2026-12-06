@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 #if ((NET_4_6 || NET_STANDARD_2_0) && UNITY_2017_1_OR_NEWER)

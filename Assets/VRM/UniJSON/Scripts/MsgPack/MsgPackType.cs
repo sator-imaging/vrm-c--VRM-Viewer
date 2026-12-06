@@ -1,4 +1,4 @@
-﻿namespace UniJSON
+namespace UniJSON
 {
     public enum MsgPackType : byte
     {

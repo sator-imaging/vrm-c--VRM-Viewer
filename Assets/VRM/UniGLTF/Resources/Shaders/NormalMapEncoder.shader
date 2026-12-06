@@ -1,4 +1,4 @@
-﻿Shader "UniGLTF/NormalMapEncoder"
+Shader "UniGLTF/NormalMapEncoder"
 {
 	Properties
 	{
